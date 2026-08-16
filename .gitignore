@@ -1,0 +1,18 @@
+# Virtual environment — never commit this
+venv/
+.venv/
+
+# Data files — too large for GitHub.
+# See the README for how to download the HDFS dataset.
+data/*
+
+# ...but DO keep the trained model, it's only ~30 KB
+!data/autoencoder.pt
+
+# Python leftovers
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
